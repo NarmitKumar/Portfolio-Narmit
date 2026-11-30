@@ -3638,6 +3638,67 @@ body {
   color: var(--text-primary);
 }
 
+/* Discipline & Mindset Box */
+.discipline-mindset-box {
+  margin-top: var(--space-xl);
+  padding: var(--space-md);
+  background: rgba(5, 7, 11, 0.7);
+  border: 1px solid rgba(214, 178, 76, 0.3);
+  border-left: 3px solid var(--accent-gold);
+  border-radius: var(--radius-xs);
+}
+.mindset-header {
+  margin-bottom: var(--space-xs);
+}
+.mindset-badge {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+  letter-spacing: 0.12em;
+}
+.mindset-title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  letter-spacing: 0.05em;
+  color: var(--text-primary);
+  margin-top: 2px;
+}
+.mindset-text {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  font-style: italic;
+  margin-bottom: var(--space-md);
+}
+.mindset-pillars {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+.pillar-item {
+  background: rgba(10, 16, 25, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-xs);
+}
+.pillar-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+  letter-spacing: 0.1em;
+  margin-bottom: 2px;
+}
+.pillar-desc {
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
 .certs-intro {
   font-family: var(--font-body);
   font-size: 0.92rem;
